@@ -1,0 +1,2 @@
+I have successfully run the Comet, with some configuration for make 2 H100 runs.
+To run Megatron-LM, I need Nvidia container tool to install on hinadori. https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html
